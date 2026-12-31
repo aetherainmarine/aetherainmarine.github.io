@@ -3,6 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y09TEKVJQK"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','G-Y09TEKVJQK');
+// 記錄訪客點擊 Email
+document.addEventListener('click',e=>{
+  if(e.target.closest('a[href^="mailto:"]'))gtag('event','contact_email_click');
+});
+</script>
 <title>蔚霖深海 Aetherain Marine｜浮動碼頭・海洋工程・遊艇顧問</title>
 <link rel="canonical" href="https://aetherainmarine.com/">
 <meta name="description" content="Aetherain Marine (蔚霖深海) is a Taiwan marine company working on floating docks, marine engineering, yacht advisory and selected European marine brands for Taiwan.">
